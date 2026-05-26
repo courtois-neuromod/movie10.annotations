@@ -1,0 +1,2597 @@
+{
+    "transcript": "This is not a drill, soldier. It's not a drill, soldier. We clear on that? This is a live project. You're a go. Training is over. Training is over. Training is over. Okay. It's fine. It's just a headache. You're burning up. It's okay. Just a headache. Anything new? No. It's just bits and pieces. I can hear Conklin's voice, and there's that photograph, but. I just can't stay with it. But you're sure it's not just a bad dream? It was a mission. And I was there. You should write it down. Now, two years we're scribbling in that notebook. It's always bad, and now it's just the same thing over and over again. But that's why we write it down. Because sooner or later, you remember something good. I do remember something good. All the time. I want one final go round. All teams listen up. We are standing by for final green. Survey two, I need to know when you've got eyes. This is survey two. I have eyes. Copy that. Survey one, this is Hub. Do you have visual contact? Hub, this is survey one. Mobile one is in motion. Survey three, that is good. Hub. Director Marshall, Langley. Langley. Stand by, please. Martin, come here. So is Donny and Jack Weller. We understand you're using the full allocation for this buy. It's where we came out. It's a lot of money, Pam. For a thief, a mole. If it does nothing more than narrow the list of suspects, it's a bargain at ten times the price. Hub, this is survey two. Escort is breaking off. Mobile one is entering the building. Gentlemen, I have the seller on site and in play. Quite frankly, there's nothing much more to discuss. All right, Pam. Your call. Go. We're on. Audio contact only. Switching to channel one now. Copy that. Hub, mobile one and seller have entered the office. Copy that. This is everything? Those are shots. Survey one, come in. Survey one, I need to know what happened. What are you seeing? Get some men in there. Get some men in there right now. Pull it up. Eye contact. I don't care if it's visual. One, can you. Are you there, mobile one? I'm sorry. Petroleum Association's annual conference here in Berlin is Pecos oil chief executive officer Yuri Gretkov. In just six years, Gretkov has turned Pecos into an oil empire, which in turn has become one of the wealthiest men in Russia. After consolidating drilling rights in the Caspian Sea and gaining control of one of the. How much?",
+    "words": [
+        {
+            "word": "This",
+            "start": 9.04,
+            "end": 9.152,
+            "confidence": 0.98492
+        },
+        {
+            "word": "is",
+            "start": 9.152,
+            "end": 9.288,
+            "confidence": 0.99829
+        },
+        {
+            "word": "not",
+            "start": 9.288,
+            "end": 9.4,
+            "confidence": 0.99953
+        },
+        {
+            "word": "a",
+            "start": 9.414,
+            "end": 9.518,
+            "confidence": 1.0
+        },
+        {
+            "word": "drill,",
+            "start": 9.534,
+            "end": 9.814,
+            "confidence": 0.99438
+        },
+        {
+            "word": "soldier.",
+            "start": 9.862,
+            "end": 10.302,
+            "confidence": 0.99703
+        },
+        {
+            "word": "It's",
+            "start": 10.366,
+            "end": 10.582,
+            "confidence": 0.48843
+        },
+        {
+            "word": "not",
+            "start": 10.606,
+            "end": 10.742,
+            "confidence": 0.99853
+        },
+        {
+            "word": "a",
+            "start": 10.766,
+            "end": 10.878,
+            "confidence": 1.0
+        },
+        {
+            "word": "drill,",
+            "start": 10.894,
+            "end": 11.11,
+            "confidence": 0.96732
+        },
+        {
+            "word": "soldier.",
+            "start": 11.15,
+            "end": 12.022,
+            "confidence": 0.40323
+        },
+        {
+            "word": "We",
+            "start": 12.206,
+            "end": 12.526,
+            "confidence": 0.68545
+        },
+        {
+            "word": "clear",
+            "start": 12.558,
+            "end": 12.726,
+            "confidence": 0.96334
+        },
+        {
+            "word": "on",
+            "start": 12.758,
+            "end": 12.878,
+            "confidence": 0.99925
+        },
+        {
+            "word": "that?",
+            "start": 12.894,
+            "end": 13.45,
+            "confidence": 0.99389
+        },
+        {
+            "word": "This",
+            "start": 15.67,
+            "end": 16.006,
+            "confidence": 0.99766
+        },
+        {
+            "word": "is",
+            "start": 16.038,
+            "end": 16.182,
+            "confidence": 0.99739
+        },
+        {
+            "word": "a",
+            "start": 16.206,
+            "end": 16.318,
+            "confidence": 1.0
+        },
+        {
+            "word": "live",
+            "start": 16.334,
+            "end": 16.558,
+            "confidence": 0.87531
+        },
+        {
+            "word": "project.",
+            "start": 16.614,
+            "end": 17.21,
+            "confidence": 0.99699
+        },
+        {
+            "word": "You're a",
+            "start": 17.63,
+            "end": 18.038,
+            "confidence": 0.41261
+        },
+        {
+            "word": "go.",
+            "start": 18.094,
+            "end": 18.69,
+            "confidence": 0.80509
+        },
+        {
+            "word": "Training",
+            "start": 22.27,
+            "end": 22.766,
+            "confidence": 0.63068
+        },
+        {
+            "word": "is",
+            "start": 22.798,
+            "end": 22.942,
+            "confidence": 0.99955
+        },
+        {
+            "word": "over.",
+            "start": 22.966,
+            "end": 23.486,
+            "confidence": 0.99562
+        },
+        {
+            "word": "Training",
+            "start": 23.638,
+            "end": 24.086,
+            "confidence": 0.49516
+        },
+        {
+            "word": "is",
+            "start": 24.118,
+            "end": 24.262,
+            "confidence": 0.98054
+        },
+        {
+            "word": "over.",
+            "start": 24.286,
+            "end": 24.85,
+            "confidence": 0.99728
+        },
+        {
+            "word": "Training",
+            "start": 26.11,
+            "end": 26.566,
+            "confidence": 0.87855
+        },
+        {
+            "word": "is",
+            "start": 26.598,
+            "end": 26.742,
+            "confidence": 0.99715
+        },
+        {
+            "word": "over.",
+            "start": 26.766,
+            "end": 27.33,
+            "confidence": 0.99738
+        },
+        {
+            "word": "Okay.",
+            "start": 75.17,
+            "end": 75.69,
+            "confidence": 0.73372
+        },
+        {
+            "word": "It's",
+            "start": 75.73,
+            "end": 75.906,
+            "confidence": 0.64163
+        },
+        {
+            "word": "fine.",
+            "start": 75.938,
+            "end": 76.59,
+            "confidence": 0.98757
+        },
+        {
+            "word": "It's",
+            "start": 78.21,
+            "end": 78.586,
+            "confidence": 0.3974
+        },
+        {
+            "word": "just",
+            "start": 78.618,
+            "end": 78.81,
+            "confidence": 0.97518
+        },
+        {
+            "word": "a",
+            "start": 78.85,
+            "end": 78.954,
+            "confidence": 0.95
+        },
+        {
+            "word": "headache.",
+            "start": 78.962,
+            "end": 79.71,
+            "confidence": 0.99586
+        },
+        {
+            "word": "You're",
+            "start": 85.68,
+            "end": 86.032,
+            "confidence": 0.9106
+        },
+        {
+            "word": "burning",
+            "start": 86.056,
+            "end": 86.344,
+            "confidence": 0.9974
+        },
+        {
+            "word": "up.",
+            "start": 86.392,
+            "end": 86.98,
+            "confidence": 0.99961
+        },
+        {
+            "word": "It's",
+            "start": 102.28,
+            "end": 102.656,
+            "confidence": 0.90664
+        },
+        {
+            "word": "okay.",
+            "start": 102.688,
+            "end": 103.38,
+            "confidence": 0.69774
+        },
+        {
+            "word": "Just",
+            "start": 105.92,
+            "end": 106.28,
+            "confidence": 0.89165
+        },
+        {
+            "word": "a",
+            "start": 106.32,
+            "end": 106.448,
+            "confidence": 0.97
+        },
+        {
+            "word": "headache.",
+            "start": 106.464,
+            "end": 107.18,
+            "confidence": 0.67074
+        },
+        {
+            "word": "Anything",
+            "start": 128.93,
+            "end": 129.458,
+            "confidence": 0.99143
+        },
+        {
+            "word": "new?",
+            "start": 129.514,
+            "end": 130.11,
+            "confidence": 1.0
+        },
+        {
+            "word": "No.",
+            "start": 130.41,
+            "end": 131.15,
+            "confidence": 0.98393
+        },
+        {
+            "word": "It's",
+            "start": 133.61,
+            "end": 133.922,
+            "confidence": 0.78006
+        },
+        {
+            "word": "just",
+            "start": 133.946,
+            "end": 134.13,
+            "confidence": 0.99567
+        },
+        {
+            "word": "bits",
+            "start": 134.17,
+            "end": 134.378,
+            "confidence": 0.99806
+        },
+        {
+            "word": "and",
+            "start": 134.394,
+            "end": 134.522,
+            "confidence": 1.0
+        },
+        {
+            "word": "pieces.",
+            "start": 134.546,
+            "end": 135.15,
+            "confidence": 0.86233
+        },
+        {
+            "word": "I",
+            "start": 138.38,
+            "end": 138.668,
+            "confidence": 0.99
+        },
+        {
+            "word": "can",
+            "start": 138.684,
+            "end": 138.788,
+            "confidence": 0.99667
+        },
+        {
+            "word": "hear",
+            "start": 138.804,
+            "end": 138.932,
+            "confidence": 0.99934
+        },
+        {
+            "word": "Conklin's",
+            "start": 138.956,
+            "end": 139.452,
+            "confidence": 0.89631
+        },
+        {
+            "word": "voice,",
+            "start": 139.476,
+            "end": 140.08,
+            "confidence": 0.99967
+        },
+        {
+            "word": "and",
+            "start": 141.5,
+            "end": 141.788,
+            "confidence": 0.6
+        },
+        {
+            "word": "there's",
+            "start": 141.804,
+            "end": 141.996,
+            "confidence": 0.62458
+        },
+        {
+            "word": "that",
+            "start": 142.028,
+            "end": 142.172,
+            "confidence": 0.99799
+        },
+        {
+            "word": "photograph,",
+            "start": 142.196,
+            "end": 142.748,
+            "confidence": 0.40074
+        },
+        {
+            "word": "but.",
+            "start": 142.804,
+            "end": 143.4,
+            "confidence": 0.84024
+        },
+        {
+            "word": "I",
+            "start": 146.38,
+            "end": 146.668,
+            "confidence": 1.0
+        },
+        {
+            "word": "just",
+            "start": 146.684,
+            "end": 146.836,
+            "confidence": 0.99924
+        },
+        {
+            "word": "can't",
+            "start": 146.868,
+            "end": 147.06,
+            "confidence": 0.54065
+        },
+        {
+            "word": "stay",
+            "start": 147.1,
+            "end": 147.3,
+            "confidence": 0.99975
+        },
+        {
+            "word": "with",
+            "start": 147.34,
+            "end": 147.492,
+            "confidence": 0.9997
+        },
+        {
+            "word": "it.",
+            "start": 147.516,
+            "end": 148.08,
+            "confidence": 0.99936
+        },
+        {
+            "word": "But",
+            "start": 148.54,
+            "end": 148.9,
+            "confidence": 0.99675
+        },
+        {
+            "word": "you're",
+            "start": 148.94,
+            "end": 149.18,
+            "confidence": 0.87889
+        },
+        {
+            "word": "sure",
+            "start": 149.22,
+            "end": 149.396,
+            "confidence": 0.99941
+        },
+        {
+            "word": "it's",
+            "start": 149.428,
+            "end": 149.66,
+            "confidence": 0.85886
+        },
+        {
+            "word": "not",
+            "start": 149.7,
+            "end": 149.804,
+            "confidence": 0.99758
+        },
+        {
+            "word": "just",
+            "start": 149.812,
+            "end": 150.148,
+            "confidence": 0.58501
+        },
+        {
+            "word": "a",
+            "start": 150.244,
+            "end": 150.404,
+            "confidence": 0.72
+        },
+        {
+            "word": "bad dream?",
+            "start": 150.412,
+            "end": 151.12,
+            "confidence": 0.74145
+        },
+        {
+            "word": "It",
+            "start": 151.94,
+            "end": 152.228,
+            "confidence": 0.99652
+        },
+        {
+            "word": "was",
+            "start": 152.244,
+            "end": 152.348,
+            "confidence": 0.99842
+        },
+        {
+            "word": "a",
+            "start": 152.364,
+            "end": 152.492,
+            "confidence": 1.0
+        },
+        {
+            "word": "mission.",
+            "start": 152.516,
+            "end": 153.16,
+            "confidence": 0.77029
+        },
+        {
+            "word": "And",
+            "start": 156.1,
+            "end": 156.412,
+            "confidence": 0.98
+        },
+        {
+            "word": "I",
+            "start": 156.436,
+            "end": 156.548,
+            "confidence": 1.0
+        },
+        {
+            "word": "was",
+            "start": 156.564,
+            "end": 156.692,
+            "confidence": 0.9999
+        },
+        {
+            "word": "there.",
+            "start": 156.716,
+            "end": 157.28,
+            "confidence": 0.99989
+        },
+        {
+            "word": "You",
+            "start": 158.1,
+            "end": 158.388,
+            "confidence": 0.9992
+        },
+        {
+            "word": "should",
+            "start": 158.404,
+            "end": 158.58,
+            "confidence": 0.99885
+        },
+        {
+            "word": "write",
+            "start": 158.62,
+            "end": 158.772,
+            "confidence": 0.99935
+        },
+        {
+            "word": "it",
+            "start": 158.796,
+            "end": 158.908,
+            "confidence": 0.99949
+        },
+        {
+            "word": "down.",
+            "start": 158.924,
+            "end": 159.48,
+            "confidence": 0.99956
+        },
+        {
+            "word": "Now,",
+            "start": 163.66,
+            "end": 164.044,
+            "confidence": 0.95604
+        },
+        {
+            "word": "two",
+            "start": 164.092,
+            "end": 164.348,
+            "confidence": 1.0
+        },
+        {
+            "word": "years",
+            "start": 164.404,
+            "end": 164.596,
+            "confidence": 0.99965
+        },
+        {
+            "word": "we're",
+            "start": 164.628,
+            "end": 164.796,
+            "confidence": 0.57372
+        },
+        {
+            "word": "scribbling",
+            "start": 164.828,
+            "end": 165.22,
+            "confidence": 0.82637
+        },
+        {
+            "word": "in",
+            "start": 165.26,
+            "end": 165.412,
+            "confidence": 0.9944
+        },
+        {
+            "word": "that",
+            "start": 165.436,
+            "end": 165.62,
+            "confidence": 0.99205
+        },
+        {
+            "word": "notebook.",
+            "start": 165.66,
+            "end": 166.244,
+            "confidence": 0.8294
+        },
+        {
+            "word": "It's",
+            "start": 166.372,
+            "end": 166.612,
+            "confidence": 0.96708
+        },
+        {
+            "word": "always",
+            "start": 166.636,
+            "end": 166.916,
+            "confidence": 0.99926
+        },
+        {
+            "word": "bad,",
+            "start": 166.988,
+            "end": 167.244,
+            "confidence": 0.99932
+        },
+        {
+            "word": "and",
+            "start": 167.292,
+            "end": 167.428,
+            "confidence": 0.94
+        },
+        {
+            "word": "now",
+            "start": 167.444,
+            "end": 167.572,
+            "confidence": 0.98379
+        },
+        {
+            "word": "it's",
+            "start": 167.596,
+            "end": 167.708,
+            "confidence": 0.98475
+        },
+        {
+            "word": "just",
+            "start": 167.724,
+            "end": 167.876,
+            "confidence": 0.96929
+        },
+        {
+            "word": "the",
+            "start": 167.908,
+            "end": 168.076,
+            "confidence": 1.0
+        },
+        {
+            "word": "same",
+            "start": 168.108,
+            "end": 168.348,
+            "confidence": 0.99979
+        },
+        {
+            "word": "thing",
+            "start": 168.404,
+            "end": 168.692,
+            "confidence": 0.99759
+        },
+        {
+            "word": "over",
+            "start": 168.756,
+            "end": 168.98,
+            "confidence": 0.99974
+        },
+        {
+            "word": "and",
+            "start": 169.02,
+            "end": 169.196,
+            "confidence": 1.0
+        },
+        {
+            "word": "over",
+            "start": 169.228,
+            "end": 169.396,
+            "confidence": 0.9996
+        },
+        {
+            "word": "again.",
+            "start": 169.428,
+            "end": 169.956,
+            "confidence": 0.99917
+        },
+        {
+            "word": "But",
+            "start": 170.108,
+            "end": 170.372,
+            "confidence": 0.99627
+        },
+        {
+            "word": "that's",
+            "start": 170.396,
+            "end": 170.548,
+            "confidence": 0.9888
+        },
+        {
+            "word": "why",
+            "start": 170.564,
+            "end": 170.716,
+            "confidence": 0.84095
+        },
+        {
+            "word": "we",
+            "start": 170.748,
+            "end": 170.892,
+            "confidence": 0.99279
+        },
+        {
+            "word": "write",
+            "start": 170.916,
+            "end": 171.028,
+            "confidence": 0.99723
+        },
+        {
+            "word": "it",
+            "start": 171.044,
+            "end": 171.172,
+            "confidence": 0.99866
+        },
+        {
+            "word": "down.",
+            "start": 171.196,
+            "end": 171.76,
+            "confidence": 0.99982
+        },
+        {
+            "word": "Because",
+            "start": 172.38,
+            "end": 172.764,
+            "confidence": 0.99777
+        },
+        {
+            "word": "sooner",
+            "start": 172.812,
+            "end": 173.092,
+            "confidence": 0.99973
+        },
+        {
+            "word": "or",
+            "start": 173.116,
+            "end": 173.228,
+            "confidence": 0.99932
+        },
+        {
+            "word": "later,",
+            "start": 173.244,
+            "end": 173.42,
+            "confidence": 0.99999
+        },
+        {
+            "word": "you",
+            "start": 173.46,
+            "end": 173.66,
+            "confidence": 0.99914
+        },
+        {
+            "word": "remember",
+            "start": 173.7,
+            "end": 173.964,
+            "confidence": 0.99755
+        },
+        {
+            "word": "something",
+            "start": 174.012,
+            "end": 174.292,
+            "confidence": 0.99886
+        },
+        {
+            "word": "good.",
+            "start": 174.356,
+            "end": 174.96,
+            "confidence": 0.99969
+        },
+        {
+            "word": "I",
+            "start": 177.82,
+            "end": 178.132,
+            "confidence": 1.0
+        },
+        {
+            "word": "do",
+            "start": 178.156,
+            "end": 178.34,
+            "confidence": 0.99609
+        },
+        {
+            "word": "remember",
+            "start": 178.38,
+            "end": 178.692,
+            "confidence": 0.94411
+        },
+        {
+            "word": "something",
+            "start": 178.756,
+            "end": 179.028,
+            "confidence": 0.9988
+        },
+        {
+            "word": "good.",
+            "start": 179.084,
+            "end": 179.68,
+            "confidence": 0.99967
+        },
+        {
+            "word": "All",
+            "start": 181.06,
+            "end": 181.372,
+            "confidence": 0.99924
+        },
+        {
+            "word": "the",
+            "start": 181.396,
+            "end": 181.508,
+            "confidence": 1.0
+        },
+        {
+            "word": "time.",
+            "start": 181.524,
+            "end": 182.08,
+            "confidence": 0.99948
+        },
+        {
+            "word": "I",
+            "start": 243.41,
+            "end": 243.722,
+            "confidence": 0.85
+        },
+        {
+            "word": "want",
+            "start": 243.746,
+            "end": 243.906,
+            "confidence": 0.99919
+        },
+        {
+            "word": "one",
+            "start": 243.938,
+            "end": 244.106,
+            "confidence": 1.0
+        },
+        {
+            "word": "final",
+            "start": 244.138,
+            "end": 244.354,
+            "confidence": 0.99958
+        },
+        {
+            "word": "go",
+            "start": 244.402,
+            "end": 244.586,
+            "confidence": 0.99552
+        },
+        {
+            "word": "round.",
+            "start": 244.618,
+            "end": 245.146,
+            "confidence": 0.60594
+        },
+        {
+            "word": "All",
+            "start": 245.298,
+            "end": 245.61,
+            "confidence": 0.99468
+        },
+        {
+            "word": "teams",
+            "start": 245.65,
+            "end": 245.946,
+            "confidence": 0.99743
+        },
+        {
+            "word": "listen",
+            "start": 245.978,
+            "end": 246.226,
+            "confidence": 0.99935
+        },
+        {
+            "word": "up.",
+            "start": 246.258,
+            "end": 246.594,
+            "confidence": 0.99587
+        },
+        {
+            "word": "We",
+            "start": 246.682,
+            "end": 246.906,
+            "confidence": 0.99792
+        },
+        {
+            "word": "are",
+            "start": 246.938,
+            "end": 247.13,
+            "confidence": 0.9954
+        },
+        {
+            "word": "standing",
+            "start": 247.17,
+            "end": 247.506,
+            "confidence": 0.99938
+        },
+        {
+            "word": "by",
+            "start": 247.538,
+            "end": 247.778,
+            "confidence": 0.99858
+        },
+        {
+            "word": "for",
+            "start": 247.834,
+            "end": 248.05,
+            "confidence": 0.99725
+        },
+        {
+            "word": "final",
+            "start": 248.09,
+            "end": 248.338,
+            "confidence": 0.99924
+        },
+        {
+            "word": "green.",
+            "start": 248.394,
+            "end": 248.65,
+            "confidence": 0.83087
+        },
+        {
+            "word": "Survey",
+            "start": 248.69,
+            "end": 248.922,
+            "confidence": 0.98335
+        },
+        {
+            "word": "two,",
+            "start": 248.946,
+            "end": 249.13,
+            "confidence": 0.98
+        },
+        {
+            "word": "I",
+            "start": 249.17,
+            "end": 249.298,
+            "confidence": 1.0
+        },
+        {
+            "word": "need",
+            "start": 249.314,
+            "end": 249.418,
+            "confidence": 0.99959
+        },
+        {
+            "word": "to",
+            "start": 249.434,
+            "end": 249.514,
+            "confidence": 1.0
+        },
+        {
+            "word": "know",
+            "start": 249.522,
+            "end": 249.618,
+            "confidence": 0.99794
+        },
+        {
+            "word": "when",
+            "start": 249.634,
+            "end": 249.714,
+            "confidence": 0.9928
+        },
+        {
+            "word": "you've",
+            "start": 249.722,
+            "end": 249.834,
+            "confidence": 0.70984
+        },
+        {
+            "word": "got",
+            "start": 249.842,
+            "end": 249.986,
+            "confidence": 0.99633
+        },
+        {
+            "word": "eyes.",
+            "start": 250.018,
+            "end": 250.684,
+            "confidence": 0.78047
+        },
+        {
+            "word": "This",
+            "start": 250.882,
+            "end": 251.144,
+            "confidence": 0.9699
+        },
+        {
+            "word": "is",
+            "start": 251.152,
+            "end": 251.272,
+            "confidence": 0.99313
+        },
+        {
+            "word": "survey",
+            "start": 251.296,
+            "end": 251.576,
+            "confidence": 0.93647
+        },
+        {
+            "word": "two.",
+            "start": 251.608,
+            "end": 251.776,
+            "confidence": 0.95
+        },
+        {
+            "word": "I",
+            "start": 251.808,
+            "end": 251.928,
+            "confidence": 1.0
+        },
+        {
+            "word": "have",
+            "start": 251.944,
+            "end": 252.072,
+            "confidence": 0.99726
+        },
+        {
+            "word": "eyes.",
+            "start": 252.096,
+            "end": 252.7,
+            "confidence": 0.53441
+        },
+        {
+            "word": "Copy",
+            "start": 253.08,
+            "end": 253.496,
+            "confidence": 0.49275
+        },
+        {
+            "word": "that.",
+            "start": 253.528,
+            "end": 254.1,
+            "confidence": 0.99913
+        },
+        {
+            "word": "Survey",
+            "start": 255.32,
+            "end": 255.816,
+            "confidence": 0.50487
+        },
+        {
+            "word": "one,",
+            "start": 255.848,
+            "end": 255.992,
+            "confidence": 0.99
+        },
+        {
+            "word": "this",
+            "start": 256.016,
+            "end": 256.128,
+            "confidence": 0.99793
+        },
+        {
+            "word": "is",
+            "start": 256.144,
+            "end": 256.272,
+            "confidence": 0.99871
+        },
+        {
+            "word": "Hub.",
+            "start": 256.296,
+            "end": 256.9,
+            "confidence": 0.70716
+        },
+        {
+            "word": "Do",
+            "start": 257.64,
+            "end": 257.904,
+            "confidence": 0.97797
+        },
+        {
+            "word": "you",
+            "start": 257.912,
+            "end": 258.032,
+            "confidence": 0.99699
+        },
+        {
+            "word": "have",
+            "start": 258.056,
+            "end": 258.192,
+            "confidence": 0.99955
+        },
+        {
+            "word": "visual",
+            "start": 258.216,
+            "end": 258.512,
+            "confidence": 0.94173
+        },
+        {
+            "word": "contact?",
+            "start": 258.576,
+            "end": 259.18,
+            "confidence": 0.99916
+        },
+        {
+            "word": "Hub,",
+            "start": 260.56,
+            "end": 261.296,
+            "confidence": 0.92739
+        },
+        {
+            "word": "this",
+            "start": 261.448,
+            "end": 261.736,
+            "confidence": 0.99439
+        },
+        {
+            "word": "is",
+            "start": 261.768,
+            "end": 261.984,
+            "confidence": 0.99904
+        },
+        {
+            "word": "survey",
+            "start": 262.032,
+            "end": 262.424,
+            "confidence": 0.70611
+        },
+        {
+            "word": "one.",
+            "start": 262.472,
+            "end": 262.68,
+            "confidence": 0.99
+        },
+        {
+            "word": "Mobile",
+            "start": 262.72,
+            "end": 263.0,
+            "confidence": 0.48861
+        },
+        {
+            "word": "one",
+            "start": 263.04,
+            "end": 263.192,
+            "confidence": 1.0
+        },
+        {
+            "word": "is",
+            "start": 263.216,
+            "end": 263.328,
+            "confidence": 0.99795
+        },
+        {
+            "word": "in",
+            "start": 263.344,
+            "end": 263.472,
+            "confidence": 0.99809
+        },
+        {
+            "word": "motion.",
+            "start": 263.496,
+            "end": 264.14,
+            "confidence": 0.96314
+        },
+        {
+            "word": "Survey",
+            "start": 268.16,
+            "end": 268.72,
+            "confidence": 0.60881
+        },
+        {
+            "word": "three,",
+            "start": 268.76,
+            "end": 269.08,
+            "confidence": 1.0
+        },
+        {
+            "word": "that",
+            "start": 269.16,
+            "end": 269.328,
+            "confidence": 0.99841
+        },
+        {
+            "word": "is",
+            "start": 269.344,
+            "end": 269.472,
+            "confidence": 0.99949
+        },
+        {
+            "word": "good.",
+            "start": 269.496,
+            "end": 270.06,
+            "confidence": 0.99738
+        },
+        {
+            "word": "Hub.",
+            "start": 273.44,
+            "end": 274.008,
+            "confidence": 0.96999
+        },
+        {
+            "word": "Director",
+            "start": 274.104,
+            "end": 274.408,
+            "confidence": 0.97843
+        },
+        {
+            "word": "Marshall,",
+            "start": 274.464,
+            "end": 274.848,
+            "confidence": 0.8581
+        },
+        {
+            "word": "Langley.",
+            "start": 274.904,
+            "end": 276.4,
+            "confidence": 0.21903
+        },
+        {
+            "word": "Langley.",
+            "start": 277.29,
+            "end": 277.93,
+            "confidence": 0.59777
+        },
+        {
+            "word": "Stand",
+            "start": 278.01,
+            "end": 278.226,
+            "confidence": 0.94565
+        },
+        {
+            "word": "by,",
+            "start": 278.258,
+            "end": 278.426,
+            "confidence": 0.53213
+        },
+        {
+            "word": "please.",
+            "start": 278.458,
+            "end": 279.03,
+            "confidence": 0.93976
+        },
+        {
+            "word": "Martin,",
+            "start": 280.85,
+            "end": 281.75,
+            "confidence": 0.75161
+        },
+        {
+            "word": "come",
+            "start": 282.05,
+            "end": 282.41,
+            "confidence": 0.98885
+        },
+        {
+            "word": "here.",
+            "start": 282.45,
+            "end": 283.01,
+            "confidence": 0.99957
+        },
+        {
+            "word": "So",
+            "start": 283.17,
+            "end": 283.442,
+            "confidence": 0.82499
+        },
+        {
+            "word": "is",
+            "start": 283.466,
+            "end": 283.578,
+            "confidence": 0.69573
+        },
+        {
+            "word": "Donny",
+            "start": 283.594,
+            "end": 283.818,
+            "confidence": 0.50354
+        },
+        {
+            "word": "and",
+            "start": 283.834,
+            "end": 283.962,
+            "confidence": 0.68
+        },
+        {
+            "word": "Jack",
+            "start": 283.986,
+            "end": 284.146,
+            "confidence": 0.92379
+        },
+        {
+            "word": "Weller.",
+            "start": 284.178,
+            "end": 284.962,
+            "confidence": 0.91704
+        },
+        {
+            "word": "We",
+            "start": 285.146,
+            "end": 285.442,
+            "confidence": 0.98902
+        },
+        {
+            "word": "understand",
+            "start": 285.466,
+            "end": 285.698,
+            "confidence": 0.99784
+        },
+        {
+            "word": "you're",
+            "start": 285.754,
+            "end": 285.898,
+            "confidence": 0.3993
+        },
+        {
+            "word": "using",
+            "start": 285.914,
+            "end": 286.066,
+            "confidence": 0.99894
+        },
+        {
+            "word": "the",
+            "start": 286.098,
+            "end": 286.218,
+            "confidence": 0.98
+        },
+        {
+            "word": "full",
+            "start": 286.234,
+            "end": 286.386,
+            "confidence": 0.99573
+        },
+        {
+            "word": "allocation",
+            "start": 286.418,
+            "end": 286.874,
+            "confidence": 0.50036
+        },
+        {
+            "word": "for",
+            "start": 286.922,
+            "end": 287.058,
+            "confidence": 0.99761
+        },
+        {
+            "word": "this",
+            "start": 287.074,
+            "end": 287.25,
+            "confidence": 0.50087
+        },
+        {
+            "word": "buy.",
+            "start": 287.29,
+            "end": 287.706,
+            "confidence": 0.72345
+        },
+        {
+            "word": "It's",
+            "start": 287.818,
+            "end": 288.082,
+            "confidence": 0.83495
+        },
+        {
+            "word": "where",
+            "start": 288.106,
+            "end": 288.242,
+            "confidence": 0.9988
+        },
+        {
+            "word": "we",
+            "start": 288.266,
+            "end": 288.378,
+            "confidence": 0.99811
+        },
+        {
+            "word": "came",
+            "start": 288.394,
+            "end": 288.57,
+            "confidence": 0.99925
+        },
+        {
+            "word": "out.",
+            "start": 288.61,
+            "end": 289.098,
+            "confidence": 0.99151
+        },
+        {
+            "word": "It's",
+            "start": 289.234,
+            "end": 289.482,
+            "confidence": 0.52161
+        },
+        {
+            "word": "a",
+            "start": 289.506,
+            "end": 289.618,
+            "confidence": 0.53
+        },
+        {
+            "word": "lot",
+            "start": 289.634,
+            "end": 289.738,
+            "confidence": 0.99995
+        },
+        {
+            "word": "of",
+            "start": 289.754,
+            "end": 289.858,
+            "confidence": 0.98
+        },
+        {
+            "word": "money,",
+            "start": 289.874,
+            "end": 290.026,
+            "confidence": 0.99992
+        },
+        {
+            "word": "Pam.",
+            "start": 290.058,
+            "end": 290.458,
+            "confidence": 0.64644
+        },
+        {
+            "word": "For",
+            "start": 290.554,
+            "end": 290.738,
+            "confidence": 0.999
+        },
+        {
+            "word": "a",
+            "start": 290.754,
+            "end": 290.882,
+            "confidence": 1.0
+        },
+        {
+            "word": "thief,",
+            "start": 290.906,
+            "end": 291.346,
+            "confidence": 0.99924
+        },
+        {
+            "word": "a",
+            "start": 291.458,
+            "end": 291.682,
+            "confidence": 0.99
+        },
+        {
+            "word": "mole.",
+            "start": 291.706,
+            "end": 292.226,
+            "confidence": 0.93
+        },
+        {
+            "word": "If",
+            "start": 292.338,
+            "end": 292.538,
+            "confidence": 0.86332
+        },
+        {
+            "word": "it",
+            "start": 292.554,
+            "end": 292.658,
+            "confidence": 0.98876
+        },
+        {
+            "word": "does",
+            "start": 292.674,
+            "end": 292.802,
+            "confidence": 0.99312
+        },
+        {
+            "word": "nothing",
+            "start": 292.826,
+            "end": 292.986,
+            "confidence": 0.52609
+        },
+        {
+            "word": "more",
+            "start": 293.018,
+            "end": 293.162,
+            "confidence": 0.998
+        },
+        {
+            "word": "than",
+            "start": 293.186,
+            "end": 293.298,
+            "confidence": 0.99768
+        },
+        {
+            "word": "narrow",
+            "start": 293.314,
+            "end": 293.522,
+            "confidence": 0.9336
+        },
+        {
+            "word": "the",
+            "start": 293.546,
+            "end": 293.658,
+            "confidence": 1.0
+        },
+        {
+            "word": "list",
+            "start": 293.674,
+            "end": 293.802,
+            "confidence": 0.99985
+        },
+        {
+            "word": "of",
+            "start": 293.826,
+            "end": 293.962,
+            "confidence": 1.0
+        },
+        {
+            "word": "suspects,",
+            "start": 293.986,
+            "end": 294.322,
+            "confidence": 0.99568
+        },
+        {
+            "word": "it's",
+            "start": 294.346,
+            "end": 294.434,
+            "confidence": 0.97477
+        },
+        {
+            "word": "a",
+            "start": 294.442,
+            "end": 294.514,
+            "confidence": 0.74
+        },
+        {
+            "word": "bargain",
+            "start": 294.522,
+            "end": 294.778,
+            "confidence": 0.99313
+        },
+        {
+            "word": "at",
+            "start": 294.794,
+            "end": 294.898,
+            "confidence": 0.99
+        },
+        {
+            "word": "ten",
+            "start": 294.914,
+            "end": 295.042,
+            "confidence": 1.0
+        },
+        {
+            "word": "times",
+            "start": 295.066,
+            "end": 295.25,
+            "confidence": 0.98925
+        },
+        {
+            "word": "the",
+            "start": 295.29,
+            "end": 295.418,
+            "confidence": 0.91
+        },
+        {
+            "word": "price.",
+            "start": 295.434,
+            "end": 296.042,
+            "confidence": 0.99977
+        },
+        {
+            "word": "Hub,",
+            "start": 296.226,
+            "end": 296.618,
+            "confidence": 0.32402
+        },
+        {
+            "word": "this",
+            "start": 296.674,
+            "end": 296.842,
+            "confidence": 0.99883
+        },
+        {
+            "word": "is",
+            "start": 296.866,
+            "end": 297.002,
+            "confidence": 0.99375
+        },
+        {
+            "word": "survey",
+            "start": 297.026,
+            "end": 297.41,
+            "confidence": 0.93699
+        },
+        {
+            "word": "two.",
+            "start": 297.45,
+            "end": 298.03,
+            "confidence": 0.81
+        },
+        {
+            "word": "Escort",
+            "start": 298.45,
+            "end": 298.93,
+            "confidence": 0.71211
+        },
+        {
+            "word": "is",
+            "start": 298.97,
+            "end": 299.122,
+            "confidence": 0.99871
+        },
+        {
+            "word": "breaking",
+            "start": 299.146,
+            "end": 299.49,
+            "confidence": 0.99724
+        },
+        {
+            "word": "off.",
+            "start": 299.53,
+            "end": 300.11,
+            "confidence": 0.99937
+        },
+        {
+            "word": "Mobile",
+            "start": 300.45,
+            "end": 300.866,
+            "confidence": 0.51601
+        },
+        {
+            "word": "one",
+            "start": 300.898,
+            "end": 301.066,
+            "confidence": 0.53
+        },
+        {
+            "word": "is",
+            "start": 301.098,
+            "end": 301.218,
+            "confidence": 0.99884
+        },
+        {
+            "word": "entering",
+            "start": 301.234,
+            "end": 301.482,
+            "confidence": 0.99778
+        },
+        {
+            "word": "the",
+            "start": 301.506,
+            "end": 301.618,
+            "confidence": 0.98
+        },
+        {
+            "word": "building.",
+            "start": 301.634,
+            "end": 302.19,
+            "confidence": 0.99847
+        },
+        {
+            "word": "Gentlemen,",
+            "start": 302.54,
+            "end": 303.036,
+            "confidence": 0.84978
+        },
+        {
+            "word": "I",
+            "start": 303.068,
+            "end": 303.188,
+            "confidence": 1.0
+        },
+        {
+            "word": "have",
+            "start": 303.204,
+            "end": 303.308,
+            "confidence": 0.97848
+        },
+        {
+            "word": "the",
+            "start": 303.324,
+            "end": 303.452,
+            "confidence": 0.99
+        },
+        {
+            "word": "seller",
+            "start": 303.476,
+            "end": 303.78,
+            "confidence": 0.6322
+        },
+        {
+            "word": "on",
+            "start": 303.82,
+            "end": 304.02,
+            "confidence": 0.99946
+        },
+        {
+            "word": "site",
+            "start": 304.06,
+            "end": 304.308,
+            "confidence": 0.98486
+        },
+        {
+            "word": "and",
+            "start": 304.364,
+            "end": 304.508,
+            "confidence": 1.0
+        },
+        {
+            "word": "in",
+            "start": 304.524,
+            "end": 304.652,
+            "confidence": 0.99033
+        },
+        {
+            "word": "play.",
+            "start": 304.676,
+            "end": 304.884,
+            "confidence": 0.99568
+        },
+        {
+            "word": "Quite",
+            "start": 304.932,
+            "end": 305.116,
+            "confidence": 0.5956
+        },
+        {
+            "word": "frankly,",
+            "start": 305.148,
+            "end": 305.412,
+            "confidence": 0.99814
+        },
+        {
+            "word": "there's",
+            "start": 305.436,
+            "end": 305.612,
+            "confidence": 0.93634
+        },
+        {
+            "word": "nothing",
+            "start": 305.636,
+            "end": 305.836,
+            "confidence": 0.99859
+        },
+        {
+            "word": "much",
+            "start": 305.868,
+            "end": 305.988,
+            "confidence": 0.99573
+        },
+        {
+            "word": "more",
+            "start": 306.004,
+            "end": 306.132,
+            "confidence": 0.99861
+        },
+        {
+            "word": "to",
+            "start": 306.156,
+            "end": 306.268,
+            "confidence": 1.0
+        },
+        {
+            "word": "discuss.",
+            "start": 306.284,
+            "end": 306.84,
+            "confidence": 0.9994
+        },
+        {
+            "word": "All",
+            "start": 313.3,
+            "end": 313.564,
+            "confidence": 0.82701
+        },
+        {
+            "word": "right,",
+            "start": 313.572,
+            "end": 313.692,
+            "confidence": 0.99856
+        },
+        {
+            "word": "Pam.",
+            "start": 313.716,
+            "end": 314.316,
+            "confidence": 0.45535
+        },
+        {
+            "word": "Your",
+            "start": 314.468,
+            "end": 314.78,
+            "confidence": 0.92197
+        },
+        {
+            "word": "call.",
+            "start": 314.82,
+            "end": 315.452,
+            "confidence": 0.99054
+        },
+        {
+            "word": "Go.",
+            "start": 315.636,
+            "end": 316.172,
+            "confidence": 0.82711
+        },
+        {
+            "word": "We're",
+            "start": 316.276,
+            "end": 316.492,
+            "confidence": 0.82814
+        },
+        {
+            "word": "on.",
+            "start": 316.516,
+            "end": 316.94,
+            "confidence": 0.99872
+        },
+        {
+            "word": "Audio",
+            "start": 317.06,
+            "end": 317.42,
+            "confidence": 0.97619
+        },
+        {
+            "word": "contact",
+            "start": 317.46,
+            "end": 317.756,
+            "confidence": 0.9957
+        },
+        {
+            "word": "only.",
+            "start": 317.828,
+            "end": 318.108,
+            "confidence": 0.98082
+        },
+        {
+            "word": "Switching",
+            "start": 318.164,
+            "end": 318.428,
+            "confidence": 0.9959
+        },
+        {
+            "word": "to",
+            "start": 318.444,
+            "end": 318.548,
+            "confidence": 1.0
+        },
+        {
+            "word": "channel",
+            "start": 318.564,
+            "end": 318.796,
+            "confidence": 0.97176
+        },
+        {
+            "word": "one",
+            "start": 318.828,
+            "end": 318.972,
+            "confidence": 1.0
+        },
+        {
+            "word": "now.",
+            "start": 318.996,
+            "end": 319.56,
+            "confidence": 0.99842
+        },
+        {
+            "word": "Copy",
+            "start": 321.34,
+            "end": 321.756,
+            "confidence": 0.76799
+        },
+        {
+            "word": "that.",
+            "start": 321.788,
+            "end": 322.36,
+            "confidence": 0.99756
+        },
+        {
+            "word": "Hub,",
+            "start": 382.57,
+            "end": 383.138,
+            "confidence": 0.69074
+        },
+        {
+            "word": "mobile",
+            "start": 383.234,
+            "end": 383.594,
+            "confidence": 0.83108
+        },
+        {
+            "word": "one",
+            "start": 383.642,
+            "end": 383.85,
+            "confidence": 0.88
+        },
+        {
+            "word": "and",
+            "start": 383.89,
+            "end": 384.066,
+            "confidence": 1.0
+        },
+        {
+            "word": "seller",
+            "start": 384.098,
+            "end": 384.45,
+            "confidence": 0.79722
+        },
+        {
+            "word": "have",
+            "start": 384.49,
+            "end": 384.666,
+            "confidence": 0.98961
+        },
+        {
+            "word": "entered",
+            "start": 384.698,
+            "end": 384.898,
+            "confidence": 0.99538
+        },
+        {
+            "word": "the",
+            "start": 384.914,
+            "end": 385.042,
+            "confidence": 1.0
+        },
+        {
+            "word": "office.",
+            "start": 385.066,
+            "end": 385.538,
+            "confidence": 0.99916
+        },
+        {
+            "word": "Copy",
+            "start": 385.674,
+            "end": 386.002,
+            "confidence": 0.95458
+        },
+        {
+            "word": "that.",
+            "start": 386.026,
+            "end": 386.59,
+            "confidence": 0.99691
+        },
+        {
+            "word": "This",
+            "start": 400.93,
+            "end": 401.266,
+            "confidence": 0.71676
+        },
+        {
+            "word": "is",
+            "start": 401.298,
+            "end": 401.442,
+            "confidence": 0.99177
+        },
+        {
+            "word": "everything?",
+            "start": 401.466,
+            "end": 402.03,
+            "confidence": 0.99458
+        },
+        {
+            "word": "Those",
+            "start": 438.42,
+            "end": 438.732,
+            "confidence": 0.89886
+        },
+        {
+            "word": "are",
+            "start": 438.756,
+            "end": 438.892,
+            "confidence": 0.82278
+        },
+        {
+            "word": "shots.",
+            "start": 438.916,
+            "end": 439.52,
+            "confidence": 0.91781
+        },
+        {
+            "word": "Survey",
+            "start": 445.96,
+            "end": 446.416,
+            "confidence": 0.62373
+        },
+        {
+            "word": "one,",
+            "start": 446.448,
+            "end": 446.592,
+            "confidence": 0.98
+        },
+        {
+            "word": "come",
+            "start": 446.616,
+            "end": 446.752,
+            "confidence": 0.99568
+        },
+        {
+            "word": "in.",
+            "start": 446.776,
+            "end": 447.032,
+            "confidence": 0.9982
+        },
+        {
+            "word": "Survey",
+            "start": 447.096,
+            "end": 447.432,
+            "confidence": 0.96287
+        },
+        {
+            "word": "one,",
+            "start": 447.456,
+            "end": 447.592,
+            "confidence": 0.91
+        },
+        {
+            "word": "I",
+            "start": 447.616,
+            "end": 447.728,
+            "confidence": 0.99
+        },
+        {
+            "word": "need",
+            "start": 447.744,
+            "end": 447.848,
+            "confidence": 0.9995
+        },
+        {
+            "word": "to",
+            "start": 447.864,
+            "end": 447.992,
+            "confidence": 0.99
+        },
+        {
+            "word": "know",
+            "start": 448.016,
+            "end": 448.152,
+            "confidence": 0.99762
+        },
+        {
+            "word": "what",
+            "start": 448.176,
+            "end": 448.336,
+            "confidence": 0.90751
+        },
+        {
+            "word": "happened.",
+            "start": 448.368,
+            "end": 448.632,
+            "confidence": 0.88367
+        },
+        {
+            "word": "What",
+            "start": 448.656,
+            "end": 448.744,
+            "confidence": 0.5311
+        },
+        {
+            "word": "are",
+            "start": 448.752,
+            "end": 448.824,
+            "confidence": 0.86479
+        },
+        {
+            "word": "you",
+            "start": 448.832,
+            "end": 448.952,
+            "confidence": 0.99287
+        },
+        {
+            "word": "seeing?",
+            "start": 448.976,
+            "end": 449.58,
+            "confidence": 0.76691
+        },
+        {
+            "word": "Get",
+            "start": 451.36,
+            "end": 451.648,
+            "confidence": 0.88779
+        },
+        {
+            "word": "some",
+            "start": 451.664,
+            "end": 451.816,
+            "confidence": 0.99122
+        },
+        {
+            "word": "men",
+            "start": 451.848,
+            "end": 451.992,
+            "confidence": 0.98412
+        },
+        {
+            "word": "in",
+            "start": 452.016,
+            "end": 452.104,
+            "confidence": 0.99481
+        },
+        {
+            "word": "there.",
+            "start": 452.112,
+            "end": 452.28,
+            "confidence": 0.99051
+        },
+        {
+            "word": "Get",
+            "start": 452.32,
+            "end": 452.448,
+            "confidence": 0.9727
+        },
+        {
+            "word": "some",
+            "start": 452.464,
+            "end": 452.592,
+            "confidence": 0.68311
+        },
+        {
+            "word": "men",
+            "start": 452.616,
+            "end": 452.752,
+            "confidence": 0.97667
+        },
+        {
+            "word": "in",
+            "start": 452.776,
+            "end": 452.864,
+            "confidence": 0.99352
+        },
+        {
+            "word": "there",
+            "start": 452.872,
+            "end": 452.992,
+            "confidence": 0.98019
+        },
+        {
+            "word": "right",
+            "start": 453.016,
+            "end": 453.152,
+            "confidence": 0.97231
+        },
+        {
+            "word": "now.",
+            "start": 453.176,
+            "end": 453.408,
+            "confidence": 0.98327
+        },
+        {
+            "word": "Pull",
+            "start": 453.464,
+            "end": 453.648,
+            "confidence": 0.55747
+        },
+        {
+            "word": "it",
+            "start": 453.664,
+            "end": 453.744,
+            "confidence": 0.62869
+        },
+        {
+            "word": "up.",
+            "start": 453.752,
+            "end": 454.3,
+            "confidence": 0.97384
+        },
+        {
+            "word": "Eye",
+            "start": 457.04,
+            "end": 457.352,
+            "confidence": 0.34593
+        },
+        {
+            "word": "contact.",
+            "start": 457.376,
+            "end": 457.68,
+            "confidence": 0.92428
+        },
+        {
+            "word": "I",
+            "start": 457.76,
+            "end": 457.904,
+            "confidence": 0.97
+        },
+        {
+            "word": "don't",
+            "start": 457.912,
+            "end": 457.984,
+            "confidence": 0.99008
+        },
+        {
+            "word": "care",
+            "start": 457.992,
+            "end": 458.064,
+            "confidence": 0.99642
+        },
+        {
+            "word": "if",
+            "start": 458.072,
+            "end": 458.168,
+            "confidence": 0.71414
+        },
+        {
+            "word": "it's",
+            "start": 458.184,
+            "end": 458.288,
+            "confidence": 0.96449
+        },
+        {
+            "word": "visual.",
+            "start": 458.304,
+            "end": 458.536,
+            "confidence": 0.97024
+        },
+        {
+            "word": "One,",
+            "start": 458.568,
+            "end": 458.76,
+            "confidence": 0.64
+        },
+        {
+            "word": "can",
+            "start": 458.8,
+            "end": 458.928,
+            "confidence": 0.55577
+        },
+        {
+            "word": "you.",
+            "start": 458.944,
+            "end": 459.5,
+            "confidence": 0.97625
+        },
+        {
+            "word": "Are",
+            "start": 459.8,
+            "end": 460.088,
+            "confidence": 0.52722
+        },
+        {
+            "word": "you",
+            "start": 460.104,
+            "end": 460.208,
+            "confidence": 0.99237
+        },
+        {
+            "word": "there,",
+            "start": 460.224,
+            "end": 460.424,
+            "confidence": 0.96495
+        },
+        {
+            "word": "mobile",
+            "start": 460.472,
+            "end": 460.96,
+            "confidence": 0.9128
+        },
+        {
+            "word": "one?",
+            "start": 461.04,
+            "end": 461.328,
+            "confidence": 0.96
+        },
+        {
+            "word": "I'm",
+            "start": 461.384,
+            "end": 461.568,
+            "confidence": 0.64978
+        },
+        {
+            "word": "sorry.",
+            "start": 461.584,
+            "end": 462.18,
+            "confidence": 0.99811
+        },
+        {
+            "word": "Petroleum",
+            "start": 483.4,
+            "end": 484.0,
+            "confidence": 0.81172
+        },
+        {
+            "word": "Association's",
+            "start": 484.04,
+            "end": 484.72,
+            "confidence": 0.45215
+        },
+        {
+            "word": "annual",
+            "start": 484.76,
+            "end": 485.048,
+            "confidence": 0.94986
+        },
+        {
+            "word": "conference",
+            "start": 485.104,
+            "end": 485.544,
+            "confidence": 0.97361
+        },
+        {
+            "word": "here",
+            "start": 485.592,
+            "end": 485.728,
+            "confidence": 0.98917
+        },
+        {
+            "word": "in",
+            "start": 485.744,
+            "end": 485.872,
+            "confidence": 0.99783
+        },
+        {
+            "word": "Berlin",
+            "start": 485.896,
+            "end": 486.184,
+            "confidence": 0.9816
+        },
+        {
+            "word": "is",
+            "start": 486.232,
+            "end": 486.392,
+            "confidence": 0.99781
+        },
+        {
+            "word": "Pecos",
+            "start": 486.416,
+            "end": 486.856,
+            "confidence": 0.95811
+        },
+        {
+            "word": "oil",
+            "start": 486.888,
+            "end": 487.128,
+            "confidence": 0.99443
+        },
+        {
+            "word": "chief",
+            "start": 487.184,
+            "end": 487.4,
+            "confidence": 0.99521
+        },
+        {
+            "word": "executive",
+            "start": 487.44,
+            "end": 487.784,
+            "confidence": 0.99998
+        },
+        {
+            "word": "officer",
+            "start": 487.872,
+            "end": 488.304,
+            "confidence": 0.99849
+        },
+        {
+            "word": "Yuri",
+            "start": 488.352,
+            "end": 488.712,
+            "confidence": 0.3609
+        },
+        {
+            "word": "Gretkov.",
+            "start": 488.736,
+            "end": 489.58,
+            "confidence": 0.61999
+        },
+        {
+            "word": "In",
+            "start": 490.04,
+            "end": 490.328,
+            "confidence": 0.99911
+        },
+        {
+            "word": "just",
+            "start": 490.344,
+            "end": 490.544,
+            "confidence": 0.9975
+        },
+        {
+            "word": "six",
+            "start": 490.592,
+            "end": 490.8,
+            "confidence": 1.0
+        },
+        {
+            "word": "years,",
+            "start": 490.84,
+            "end": 490.992,
+            "confidence": 0.99901
+        },
+        {
+            "word": "Gretkov",
+            "start": 491.016,
+            "end": 491.4,
+            "confidence": 0.52405
+        },
+        {
+            "word": "has",
+            "start": 491.44,
+            "end": 491.568,
+            "confidence": 0.99094
+        },
+        {
+            "word": "turned",
+            "start": 491.584,
+            "end": 491.792,
+            "confidence": 0.9971
+        },
+        {
+            "word": "Pecos",
+            "start": 491.816,
+            "end": 492.232,
+            "confidence": 0.87721
+        },
+        {
+            "word": "into",
+            "start": 492.256,
+            "end": 492.416,
+            "confidence": 0.99766
+        },
+        {
+            "word": "an",
+            "start": 492.448,
+            "end": 492.616,
+            "confidence": 0.99479
+        },
+        {
+            "word": "oil",
+            "start": 492.648,
+            "end": 492.96,
+            "confidence": 0.99996
+        },
+        {
+            "word": "empire,",
+            "start": 493.04,
+            "end": 493.552,
+            "confidence": 0.55615
+        },
+        {
+            "word": "which",
+            "start": 493.656,
+            "end": 493.896,
+            "confidence": 0.95121
+        },
+        {
+            "word": "in",
+            "start": 493.928,
+            "end": 494.048,
+            "confidence": 0.94808
+        },
+        {
+            "word": "turn",
+            "start": 494.064,
+            "end": 494.62,
+            "confidence": 0.53422
+        },
+        {
+            "word": "has",
+            "start": 499.24,
+            "end": 499.552,
+            "confidence": 0.95261
+        },
+        {
+            "word": "become",
+            "start": 499.576,
+            "end": 499.76,
+            "confidence": 0.99904
+        },
+        {
+            "word": "one",
+            "start": 499.8,
+            "end": 499.904,
+            "confidence": 1.0
+        },
+        {
+            "word": "of",
+            "start": 499.912,
+            "end": 499.984,
+            "confidence": 1.0
+        },
+        {
+            "word": "the",
+            "start": 499.992,
+            "end": 500.088,
+            "confidence": 1.0
+        },
+        {
+            "word": "wealthiest",
+            "start": 500.104,
+            "end": 500.536,
+            "confidence": 0.94345
+        },
+        {
+            "word": "men",
+            "start": 500.568,
+            "end": 500.712,
+            "confidence": 0.99724
+        },
+        {
+            "word": "in",
+            "start": 500.736,
+            "end": 500.872,
+            "confidence": 0.99683
+        },
+        {
+            "word": "Russia.",
+            "start": 500.896,
+            "end": 501.406,
+            "confidence": 0.82558
+        },
+        {
+            "word": "After",
+            "start": 501.528,
+            "end": 501.81,
+            "confidence": 0.99186
+        },
+        {
+            "word": "consolidating",
+            "start": 501.85,
+            "end": 502.418,
+            "confidence": 0.50312
+        },
+        {
+            "word": "drilling",
+            "start": 502.474,
+            "end": 502.802,
+            "confidence": 0.72576
+        },
+        {
+            "word": "rights",
+            "start": 502.826,
+            "end": 503.01,
+            "confidence": 0.92141
+        },
+        {
+            "word": "in",
+            "start": 503.05,
+            "end": 503.13,
+            "confidence": 0.99429
+        },
+        {
+            "word": "the",
+            "start": 503.13,
+            "end": 503.218,
+            "confidence": 1.0
+        },
+        {
+            "word": "Caspian",
+            "start": 503.234,
+            "end": 503.634,
+            "confidence": 0.93911
+        },
+        {
+            "word": "Sea",
+            "start": 503.682,
+            "end": 504.018,
+            "confidence": 0.97183
+        },
+        {
+            "word": "and",
+            "start": 504.074,
+            "end": 504.242,
+            "confidence": 0.99
+        },
+        {
+            "word": "gaining",
+            "start": 504.266,
+            "end": 504.514,
+            "confidence": 0.99703
+        },
+        {
+            "word": "control",
+            "start": 504.562,
+            "end": 504.818,
+            "confidence": 0.99977
+        },
+        {
+            "word": "of",
+            "start": 504.874,
+            "end": 505.018,
+            "confidence": 0.99
+        },
+        {
+            "word": "one",
+            "start": 505.034,
+            "end": 505.114,
+            "confidence": 0.99
+        },
+        {
+            "word": "of",
+            "start": 505.122,
+            "end": 505.194,
+            "confidence": 0.98
+        },
+        {
+            "word": "the.",
+            "start": 505.202,
+            "end": 505.75,
+            "confidence": 0.9
+        },
+        {
+            "word": "How",
+            "start": 559.48,
+            "end": 559.792,
+            "confidence": 0.97447
+        },
+        {
+            "word": "much?",
+            "start": 559.816,
+            "end": 559.88,
+            "confidence": 0.9997
+        }
+    ]
+}
