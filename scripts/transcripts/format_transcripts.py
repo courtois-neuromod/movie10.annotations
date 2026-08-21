@@ -26,25 +26,20 @@ def format_transcripts(
     out_path: str,
 ) -> None:
     """
-    Produces timeseries of video frame annotations aligned
-    with vjepa embeddings to identify on-screen THINGS images.
+    Formats assembly-AI produced speech-to-text transcriptions 
+    based on film audio into cleaner, flatter .json structure.
 
-    Exports THINGS image and category numbers as timeseries with
-    time bins of 1.49s duration to sync with the fMRI sampling rate (TR).
-
-    Parameter
+    Parameters
     ----------
-    subject:
-        Individual subject identifier (two digit number, e.g., "01").
+    in_path:
+        Path to the input directory with unformatted .json transcripts.
+    out_path:
+        Path to the output directory.
 
     Output
     ----------
         The following output files are created:
-        - **{out_path}/sub-{subject}_task-things_desc-perTR_annotation.h5**
-        Timeseries of image number and category, nested per session and
-        run for a given subject.
-        - **{out_path}/nr2labels.json** Lookup table mapping image numbers
-        to image labels, and image category numbers to image category names.
+        - **{out_path}/{mvie}/movie10_{seg_name}_model-AA_transcript.json**
     """
     for mvie in ["bourne", "figures", "life", "wolf"]:
         tr_list = sorted(glob.glob(
